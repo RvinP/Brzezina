@@ -1,0 +1,6 @@
+.godot/
+.art-work/
+.ai/
+.DS_Store
+*.tmp
+*.log
